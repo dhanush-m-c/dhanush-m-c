@@ -31,5 +31,9 @@ jobs:
           git add assets/github-stats.svg assets/github-languages.svg assets/github-streak.svg assets/neofetch-terminal.svg .github/scripts/telemetry-cache.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: refresh live GitHub telemetry and streak SVGs"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              sleep 3
+            done
+            exit 1
           fi

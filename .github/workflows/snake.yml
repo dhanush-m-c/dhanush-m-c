@@ -53,5 +53,9 @@ jobs:
           git add assets/github-contribution-grid-snake-dark.svg
           if ! git diff --staged --quiet; then
             git commit -m "chore: refresh styled contribution snake SVG"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              sleep 3
+            done
+            exit 1
           fi
