@@ -10,8 +10,8 @@
   <rect x="2" y="2" width="110" height="2" rx="1" fill="url(#scanSweep)">
     <animate attributeName="x" values="2;288;2" dur="3.4s" repeatCount="indefinite"/>
   </rect>
-  <text x="16" y="23" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">identity: verified · ascii-monochrome</text>
-  <text x="366" y="23" text-anchor="end" fill="#22C55E" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">ACTIVE</text>
+  <text x="16" y="23" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">2.5D depth · monochrome-ascii</text>
+  <text x="366" y="23" text-anchor="end" fill="#22C55E" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Active</text>
   <rect x="374" y="13" width="7" height="12" rx="1" fill="#22D3EE">
     <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
   </rect>

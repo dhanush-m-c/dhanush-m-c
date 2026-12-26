@@ -6,8 +6,8 @@ Your previous live GitHub profile README is preserved at `README.backup.md`.
 
 ## 2. Final Polished Sections & Assets
 
-1. **Hero**: `assets/hero-intro.svg`, `assets/hero-workstation-top.svg`, `assets/dhanush-natural.gif` (crisp medium `640px` width inside native `660×501` bounds), `assets/hero-workstation-bottom.svg`.
-2. **ASCII Portrait + Neofetch Terminal**: `assets/portrait-top.svg`, `assets/ascii-portrait.gif` (`8.2s` slow-motion scanline, cyan sweep & eased parallax) with `assets/ascii-portrait.png` static fallback inside `<picture>`, `assets/portrait-scanline.svg`, `assets/neofetch-terminal.svg`.
+1. **Hero**: `assets/hero-intro.svg`, `assets/hero-workstation-top.svg`, clarity-enhanced `assets/dhanush-natural.gif` (`1.77 MB` rendered at balanced `600px` inside native `660×501`) with `assets/dhanush-workstation.png` static fallback via `<picture>`, `assets/hero-workstation-bottom.svg`.
+2. **ASCII Portrait + Neofetch Terminal**: `assets/portrait-top.svg`, genuine 2.5D layered slow-motion `assets/ascii-portrait.gif` (subtle head tilt, chest breathing, character depth parallax & studio light sweep directly from `1254×1254` source) with `assets/ascii-portrait.png` static fallback inside `<picture>`, `assets/portrait-scanline.svg`, `assets/neofetch-terminal.svg`.
 3. **About Me**: Centered `Inter` copy + `assets/about-statement.svg`.
 4. **Current Focus**: Four aligned `width="204"` cards (`assets/focus-*.svg`).
 5. **Tech Stack**: `29` uniform `48×48` official tiles (`assets/tech/*.svg`).

@@ -5,11 +5,15 @@
 
 <br />
 
-<img src="./assets/hero-workstation-top.svg" alt="Developer Workstation Terminal Bar" width="640" />
+<img src="./assets/hero-workstation-top.svg" alt="Developer Workstation Terminal Bar" width="600" />
 <br />
-<img src="./assets/dhanush-natural.gif" alt="Dhanush M C Developer Workstation" width="640" />
+<picture>
+  <source srcset="./assets/dhanush-natural.gif" media="(prefers-color-scheme: dark)" />
+  <source srcset="./assets/dhanush-natural.gif" media="(prefers-color-scheme: light)" />
+  <img src="./assets/dhanush-workstation.png" alt="Dhanush M C Developer Workstation" width="600" />
+</picture>
 <br />
-<img src="./assets/hero-workstation-bottom.svg" alt="Developer Workstation Telemetry Stream" width="640" />
+<img src="./assets/hero-workstation-bottom.svg" alt="Developer Workstation Telemetry Stream" width="600" />
 
 <br /><br />
 
