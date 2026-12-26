@@ -1,6 +1,6 @@
 {
   "username": "dhanush-m-c",
-  "lastSyncedUtc": "2026-12-26 11:19 UTC",
+  "lastSyncedUtc": "2026-12-26 11:25 UTC",
   "totalRepos": 9,
   "originalRepos": 6,
   "forkedRepos": 3,
@@ -40,5 +40,15 @@
       "pct": 2.43,
       "color": "#22C55E"
     }
-  ]
+  ],
+  "streak": {
+    "verified": true,
+    "total": 28,
+    "current": 1,
+    "longest": 2,
+    "totalRange": "Jan 1, 2026 – Present",
+    "currentRange": "Dec 26, 2026",
+    "longestRange": "Dec 11, 2026 – Dec 12, 2026",
+    "progressRatio": 0.5
+  }
 }

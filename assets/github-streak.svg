@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 198" fill="none">
+  <defs>
+    <linearGradient id="stkTop" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#A78BFA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ringCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .head { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .ringProg { stroke-dasharray: 226.2; stroke-dashoffset: 113.1; animation: ringSweep 5s ease-in-out infinite; }
+    .num { animation: numPulse 4.2s ease-in-out infinite; }
+    .num2 { animation: numPulse 4.2s ease-in-out 0.35s infinite; }
+    .num3 { animation: numPulse 4.2s ease-in-out 0.7s infinite; }
+    @keyframes ringSweep {
+      0%, 100% { stroke-dashoffset: 131.1; opacity: 0.9; }
+      45%, 70% { stroke-dashoffset: 113.1; opacity: 1; }
+    }
+    @keyframes numPulse { 0%, 100% { opacity: 0.92; } 50% { opacity: 1; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="197" rx="12" fill="#080B12" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="120" y1="1" x2="760" y2="1" stroke="url(#stkTop)" stroke-width="1.5"/>
+
+  <!-- Column Dividers -->
+  <line x1="293" y1="24" x2="293" y2="174" stroke="#1E293B"/>
+  <line x1="587" y1="24" x2="587" y2="174" stroke="#1E293B"/>
+
+  <!-- LEFT: Total Contributions -->
+  <g class="num">
+    <text x="146.5" y="88" text-anchor="middle" class="head" font-size="34" font-weight="700" fill="#F8FAFC">28</text>
+    <text x="146.5" y="122" text-anchor="middle" class="head" font-size="14" font-weight="600" fill="#A78BFA">Total Contributions</text>
+    <text x="146.5" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Jan 1, 2026 – Present</text>
+  </g>
+
+  <!-- CENTER: Current Streak with Cyan Circular Indicator -->
+  <g class="num2">
+    <circle cx="440" cy="78" r="36" stroke="#1E293B" stroke-width="5"/>
+    <circle cx="440" cy="78" r="36" stroke="url(#ringCyan)" stroke-width="5" stroke-linecap="round" transform="rotate(-90 440 78)" class="ringProg"/>
+    <!-- Subtle top flame badge cleanly centered at top of ring -->
+    <circle cx="440" cy="42" r="9.5" fill="#080B12" stroke="#1E293B"/>
+    <path d="M440 35.5C440 35.5 443.8 39 443.8 42.3C443.8 44.5 442.1 46.2 440 46.2C437.9 46.2 436.2 44.5 436.2 42.3C436.2 40.9 436.9 39.6 437.7 38.7C437.7 39.8 438.4 40.5 439.2 40.5C439.8 40.5 440 38.2 440 35.5Z" fill="#22D3EE"/>
+    <text x="440" y="88" text-anchor="middle" class="head" font-size="28" font-weight="700" fill="#F8FAFC">1</text>
+    <text x="440" y="136" text-anchor="middle" class="head" font-size="14" font-weight="600" fill="#22D3EE">Current Streak</text>
+    <text x="440" y="156" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Dec 26, 2026</text>
+  </g>
+
+  <!-- RIGHT: Longest Streak -->
+  <g class="num3">
+    <text x="733.5" y="88" text-anchor="middle" class="head" font-size="34" font-weight="700" fill="#F8FAFC">2</text>
+    <text x="733.5" y="122" text-anchor="middle" class="head" font-size="14" font-weight="600" fill="#A78BFA">Longest Streak</text>
+    <text x="733.5" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Dec 11, 2026 – Dec 12, 2026</text>
+  </g>
+
+  <text x="440" y="185" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B">Synced 2026-12-26 11:25 UTC · GitHub Public Telemetry + Graph Calendar</text>
+</svg>

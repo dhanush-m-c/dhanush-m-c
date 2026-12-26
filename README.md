@@ -172,6 +172,10 @@
   </tr>
 </table>
 
+<br />
+
+<img src="./assets/github-streak.svg" alt="Contribution Streak Dashboard: Total Contributions, Current Streak, and Longest Streak" width="100%" />
+
 </div>
 
 <br />

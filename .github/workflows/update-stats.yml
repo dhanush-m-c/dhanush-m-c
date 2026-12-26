@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Sync real GitHub telemetry, languages, and neofetch SVGs
+      - name: Sync real GitHub telemetry, streak dashboard, languages, and neofetch SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: dhanush-m-c
@@ -28,8 +28,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/github-languages.svg assets/neofetch-terminal.svg .github/scripts/telemetry-cache.json
+          git add assets/github-stats.svg assets/github-languages.svg assets/github-streak.svg assets/neofetch-terminal.svg .github/scripts/telemetry-cache.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore: refresh live GitHub telemetry SVGs"
+            git commit -m "chore: refresh live GitHub telemetry and streak SVGs"
             git push
           fi
