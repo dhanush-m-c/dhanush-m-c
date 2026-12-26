@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 192" fill="none">
+  <defs>
+    <linearGradient id="closingBg" x1="0" y1="0" x2="880" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="cyanSweep" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#A78BFA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shimmerBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .disp { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .t1 { animation: rev 5.5s ease-in-out infinite; }
+    .t2 { animation: rev 5.5s ease-in-out 0.35s infinite; }
+    .t3 { animation: rev 5.5s ease-in-out 0.7s infinite; }
+    @keyframes rev { 0%, 100% { opacity: 0.86; } 50% { opacity: 1; } }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="191" rx="12" fill="url(#closingBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="120" y1="1" x2="760" y2="1" stroke="url(#cyanSweep)" stroke-width="1.6"/>
+  <rect x="180" y="0.5" width="160" height="2" rx="1" fill="url(#shimmerBar)">
+    <animate attributeName="x" values="180;540;180" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="440" y="60" text-anchor="middle" class="disp t1" font-weight="700" font-size="21" letter-spacing="3.6" fill="#F8FAFC">KEEP BUILDING.</text>
+  <text x="440" y="96" text-anchor="middle" class="disp t2" font-weight="700" font-size="21" letter-spacing="3.6" fill="#60A5FA">KEEP LEARNING.</text>
+  <text x="440" y="132" text-anchor="middle" class="disp t3" font-weight="700" font-size="21" letter-spacing="3.6" fill="#22D3EE">KEEP EVOLVING.</text>
+  <text x="562" y="131" class="disp t3" font-size="19" fill="#F8FAFC">🚀</text>
+
+  <line x1="360" y1="152" x2="520" y2="152" stroke="#1E293B"/>
+  <text x="440" y="172" text-anchor="middle" class="mono" font-size="11" letter-spacing="1.2" fill="#94A3B8">Dhanush M C · B.Tech CSE (AI &amp; ML) · LPU 2028 · github.com/dhanush-m-c</text>
+</svg>

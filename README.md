@@ -1,360 +1,235 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="./assets/banner.svg" alt="Dhanush M C — Software Engineer &amp; AI/ML Engineer Banner" width="100%" />
+<!-- 01. HERO — ANIMATED DEVELOPER WORKSTATION -->
+<img src="./assets/hero-intro.svg" alt="Hi, I'm Dhanush M C — AI / ML Engineer in Progress and Backend Developer" width="100%" />
 
-<br/><br/>
+<br />
 
-<!-- ANIMATED TYPING ROLES -->
-<a href="https://github.com/dhanush-m-c">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&multiline=false&width=620&height=45&lines=Software+Engineer;AI+%26+ML+Engineer;Backend+%26+REST+API+Architect;Cloud+%26+DevOps+Practitioner" alt="Animated Typing Roles: Software Engineer, AI &amp; ML Engineer, Backend &amp; REST API Architect, Cloud &amp; DevOps Practitioner" />
-</a>
+<img src="./assets/hero-workstation-top.svg" alt="Developer Workstation Terminal Bar" width="640" />
+<br />
+<img src="./assets/dhanush-natural.gif" alt="Dhanush M C Developer Workstation" width="640" />
+<br />
+<img src="./assets/hero-workstation-bottom.svg" alt="Developer Workstation Telemetry Stream" width="640" />
 
-<p align="center">
-  <b>B.Tech in Computer Science Engineering (Artificial Intelligence &amp; Machine Learning)</b><br/>
-  <i>Architecting high-performance backend microservices, resilient distributed pipelines, and predictive machine learning intelligence.</i>
-</p>
-
-<!-- SOCIAL BADGES & QUICK LINKS -->
-<p align="center">
-  <a href="https://linkedin.com/in/dhanush-m-c" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/dhanush-m-c">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-  &nbsp;
-  <a href="mailto:dhanushmc14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Dhanush M C" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=dhanush-m-c&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views Counter" />
-</p>
-
-<!-- ACTION CTA -->
-<p align="center">
-  <a href="#-featured-projects">
-    <img src="https://img.shields.io/badge/EXPLORE%20FEATURED%20PROJECTS-22D3EE?style=for-the-badge&logo=rocket&logoColor=040711" alt="Explore Featured Projects" />
-  </a>
-</p>
-
-<!-- SECTION DIVIDER -->
-<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-
-</div>
-
-<br/>
-
-## 👨‍💻 About Me
-
-I am a Software Engineer and AI/ML specialist with a solid foundation in **Computer Science Engineering (AI & ML)**. I bridge the gap between machine learning models and production-grade software by writing clean, test-driven, and highly maintainable systems.
-
-- 🎓 **Education**: B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning)
-- 💼 **Primary Discipline**: Backend Architecture, REST API Engineering, and Predictive Machine Learning Systems
-- 🛠️ **Engineering Principles**: Modular microservices, strong typing, deterministic testing, CI/CD automation, and zero-downtime reliability
-- 🎯 **Career Objective**: Software Engineer (SDE) & AI/ML Engineer roles focused on high-scale distributed systems and data intelligence
-- 💡 **Core Interests**: Distributed log streaming, vector search manifolds, automated replenishment intelligence, and containerized cloud runtimes
-
-<br/>
-
-<div align="center">
-  <!-- INTERACTIVE TERMINAL & NEURAL CORE ILLUSTRATION -->
-  <img src="./assets/developer-illustration.svg" alt="Interactive Developer IDE &amp; Neural Core Illustration" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-</div>
-
-<br/>
-
-## 🔭 Current Learning and Focus Areas
-
-My ongoing engineering research and deep dives center around scalable computational foundations:
-
-- ⚡ **High-Throughput Distributed Backends**: Designing asynchronous event-driven services with FastAPI, connection pooling, Redis caching, and robust database indexing.
-- 🧠 **Applied Intelligence & Telemetry Analytics**: Formulating multi-signal operational anomaly classifiers to minimize Mean Time to Resolution (MTTR) in complex service topologies.
-- ☁️ **Containerization & Deployment Automation**: Hardening multi-stage Docker builds, managing container environments, and crafting automated GitHub Actions delivery pipelines.
-- 📐 **Latent Memory & Unsupervised State Mapping**: Investigating cognitive memory mechanisms capable of discovering uncharted operational states in dynamic environments.
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-</div>
-
-<br/>
-
-## 🛠️ Technology Stack
-
-A curated overview of technologies, frameworks, and developer tooling utilized across production codebases:
-
-### 💻 Programming & Query Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3%20%2F%20SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="CSS3 / SCSS" />
-</p>
-
-### 🧠 Artificial Intelligence & Data Science
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-</p>
-
-### 🌐 Backend Engineering & Web Frameworks
-<p align="left">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
-</p>
-
-### 🗄️ Database Management & Caching
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
-
-### ☁️ Cloud, DevOps & Environment
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-</p>
-
-### 🔧 Developer Workstation & Tooling
-<p align="left">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-</p>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-Real, verified engineering initiatives emphasizing production software practices, predictive intelligence, and system reliability:
-
----
-
-### 1. 📦 StockIQ — AI-Powered Supermarket Inventory Intelligence
-
-<a href="https://github.com/dhanush-m-c/stockiq-inventory-intelligence">
-  <img src="./assets/project-stockiq.svg" alt="StockIQ Project Card" width="100%" />
-</a>
-
-> **Value Proposition:** An intelligent supermarket inventory risk and replenishment dashboard that predicts stockout events, assesses perishability decay, and automates reordering thresholds.
-
-- **Status**: `Public Repository` • Active Codebase
-- **Primary Technologies**: Python, Machine Learning, Data Analytics, Pandas, Scikit-Learn, Streamlit
-- **Key Highlights**:
-  - Analyzes historical turnover velocity to prevent costly retail stockouts and surplus spoilage.
-  - Generates automated reorder quantity recommendations based on lead times and seasonal volatility.
-  - Interactive visualization interface providing actionable inventory risk scorecards.
-- **Repository**: [github.com/dhanush-m-c/stockiq-inventory-intelligence](https://github.com/dhanush-m-c/stockiq-inventory-intelligence)
-
----
-
-### 2. 🛡️ AegisOps AI — IT Incident Intelligence & Root-Cause Observability
+<br /><br />
 
 <a href="https://github.com/dhanush-m-c">
-  <img src="./assets/project-aegisops.svg" alt="AegisOps AI Project Card" width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=dhanush-m-c&color=22D3EE&style=for-the-badge&label=PROFILE+VIEWS&labelColor=111827" alt="Profile Views Counter" />
 </a>
 
-> **Value Proposition:** Autonomous IT operations intelligence engine designed to parse high-velocity streaming telemetry, detect cascading infrastructure anomalies, and isolate root causes in real time.
-
-- **Status**: `In Active Development` • Upcoming Release
-- **Primary Technologies**: Python, Machine Learning, REST APIs, Microservices Architecture, Docker, Telemetry Parsers
-- **Key Highlights**:
-  - Parses heterogeneous server and application log streams to compute multi-factor system health scores.
-  - Correlates cross-service metric fluctuations to shorten incident triage and diagnostic overhead.
-  - Container-ready service architecture built for modular integration into production observability stacks.
-- **Repository Tracker**: [dhanush-m-c on GitHub](https://github.com/dhanush-m-c) *(Repository publication in progress)*
-
----
-
-### 3. 🧠 TriMemory AI — Unknown Operational-State Discovery & Cognitive Memory
-
-<a href="https://github.com/dhanush-m-c">
-  <img src="./assets/project-trimemory.svg" alt="TriMemory AI Project Card" width="100%" />
-</a>
-
-> **Value Proposition:** Research-oriented cognitive architecture investigating hierarchical memory layers to map high-dimensional latent manifolds and uncover uncataloged system operating states.
-
-- **Status**: `Research & Prototype Phase` • Experimental Initiative
-- **Primary Technologies**: Python, Cognitive AI Models, Temporal Graph Memory, High-Dimensional Vector Spaces, Unsupervised Learning
-- **Key Highlights**:
-  - Models tri-layer memory retention (sensory buffer, episodic trace, and semantic consolidation) for complex sequential workflows.
-  - Identifies rare out-of-distribution behavioral patterns without relying on brittle rule-based heuristics.
-  - Evaluates topological state transitions to detect latent edge-case degradation before system failure.
-- **Research Tracker**: [dhanush-m-c on GitHub](https://github.com/dhanush-m-c) *(Prototyping & validation ongoing)*
-
----
-
-### 4. 🍽️ Restaurant Website — Responsive Dining Platform
-
-<a href="https://github.com/dhanush-m-c/restaurant-website">
-  <img src="./assets/project-restaurant.svg" alt="Restaurant Website Project Card" width="100%" />
-</a>
-
-> **Value Proposition:** High-performance, mobile-first culinary web application featuring dynamic menu categorization, smooth animations, and optimized asset delivery.
-
-- **Status**: `Public Repository` • Active Codebase
-- **Primary Technologies**: HTML5, CSS3 / SCSS, JavaScript (ES6+), Bootstrap
-- **Key Highlights**:
-  - Fully responsive grid layout providing seamless usability across mobile, tablet, and desktop viewports.
-  - Clean modular SCSS styling with customized interactive components and smooth hover states.
-- **Repository**: [github.com/dhanush-m-c/restaurant-website](https://github.com/dhanush-m-c/restaurant-website)
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
 </div>
 
-<br/>
+<br />
 
-## 📊 GitHub Statistics and Language Distribution
+<!-- 02. ASCII PORTRAIT + NEOFETCH TERMINAL -->
+<table>
+  <tr>
+    <td width="42%" align="center" valign="top">
+      <img src="./assets/portrait-top.svg" alt="ASCII Portrait Scanner Header" width="100%" />
+      <picture>
+        <source srcset="./assets/ascii-portrait.gif" media="(prefers-color-scheme: dark)" />
+        <source srcset="./assets/ascii-portrait.gif" media="(prefers-color-scheme: light)" />
+        <img src="./assets/ascii-portrait.png" alt="Dhanush M C Monochrome ASCII Portrait" width="100%" />
+      </picture>
+      <img src="./assets/portrait-scanline.svg" alt="ASCII Portrait Scanline Bar" width="100%" />
+    </td>
+    <td width="58%" valign="top">
+      <img src="./assets/neofetch-terminal.svg" alt="Dhanush M C Neofetch Terminal Identity, System Info, Engineering Interests, and Live GitHub Telemetry" width="100%" />
+    </td>
+  </tr>
+</table>
 
-Real-time activity and language metrics generated dynamically via GitHub APIs:
+<br />
 
+<!-- 03. ABOUT ME -->
 <div align="center">
-  <table border="0" style="border: none; background: transparent;">
-    <tr style="border: none; background: transparent;">
-      <td width="50%" align="center" style="border: none; background: transparent;">
-        <a href="https://github.com/dhanush-m-c">
-          <img src="https://github-readme-stats.vercel.app/api?username=dhanush-m-c&show_icons=true&theme=radical&bg_color=040711&title_color=22D3EE&text_color=E2E8F0&icon_color=A855F7&border_color=8B5CF6&border_radius=12&include_all_commits=true&count_private=true" width="100%" alt="Dhanush M C GitHub Overview Stats" />
-        </a>
-      </td>
-      <td width="50%" align="center" style="border: none; background: transparent;">
-        <a href="https://github.com/dhanush-m-c">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanush-m-c&layout=compact&bg_color=040711&title_color=22D3EE&text_color=E2E8F0&border_color=8B5CF6&border_radius=12" width="100%" alt="Dhanush M C Most Used Languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
 
-<br/>
+<img src="./assets/header-about.svg" alt="About Me" width="100%" />
 
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-</div>
-
-<br/>
-
-## 🔥 Contribution Streak
-
-Tracking continuous coding consistency and commit momentum across public repositories:
-
-<div align="center">
-  <a href="https://github.com/dhanush-m-c">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhanush-m-c&theme=radical&background=040711&stroke=8B5CF6&ring=22D3EE&fire=A855F7&currStreakNum=22D3EE&sideNums=E2E8F0&currStreakLabel=A855F7&sideLabels=94A3B8&dates=64748B&border_radius=12" width="100%" alt="Dhanush M C GitHub Contribution Streak" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-</div>
-
-<br/>
-
-## 🐍 Animated Contribution Snake
-
-Dynamic contribution visualization generated automatically every 12 hours via [Platane/snk](https://github.com/Platane/snk) and GitHub Actions:
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhanush-m-c/dhanush-m-c/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhanush-m-c/dhanush-m-c/output/github-contribution-grid-snake.svg">
-    <img alt="Dhanush M C Contribution Grid Snake Animation" src="./assets/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-  <br/>
-  <sub><i>⚡ Automated via GitHub Actions workflow running on schedule &bull; Generates custom neon snake animation on the output branch</i></sub>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-</div>
-
-<br/>
-
-## 🎓 Research, Achievements & Academic Milestones
-
-Verified technical focus and academic credentials:
-
-- 🎓 **Undergraduate Degree**: B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning)
-  - Rigorous coursework in Data Structures & Algorithms, Database Management Systems, Distributed Computing, Artificial Intelligence, Deep Learning, and Operating Systems.
-- 🔬 **Research & Applied Focus**:
-  - Investigation into temporal multi-level memory models for automated system state discovery (**TriMemory AI**).
-  - Applied machine learning pipelines for predictive perishability tracking and retail supply chain intelligence (**StockIQ**).
-  - Telemetry log stream parsing and incident classification algorithms (**AegisOps AI**).
-- 🏆 **Software Engineering Practices**:
-  - Building end-to-end full-stack architectures with modular containerization and automated CI/CD workflows.
-  - Committed to reproducible open-source codebases, comprehensive documentation, and deterministic testing.
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="Section Divider" />
-</div>
-
-<br/>
-
-## 📬 Contact and Collaboration
-
-I am actively open to discussing full-time **Software Engineering**, **AI/ML Engineering**, and **Backend Development** opportunities. Feel free to connect or reach out directly:
-
-<div align="center">
+<br /><br />
 
 <p align="center">
-  <a href="https://linkedin.com/in/dhanush-m-c" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Dhanush M C on LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:dhanushmc14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an Email to Dhanush M C" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/dhanush-m-c">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow Dhanush M C on GitHub" />
-  </a>
+  🎓 Computer Science &amp; Engineering — AI/ML<br /><br />
+  💻 Software Development and Backend Engineering<br /><br />
+  🤖 AI/ML Enthusiast<br /><br />
+  🚀 Building intelligent and scalable applications<br /><br />
+  🌱 Exploring Generative AI, backend architecture and cloud technologies.
 </p>
 
-<br/>
+<br />
 
-<!-- CLOSING FOOTER BANNER -->
-<img src="./assets/footer-banner.svg" alt="Dhanush M C Closing Banner" width="100%" />
+<img src="./assets/about-statement.svg" alt="I enjoy engineering intelligent systems, solving challenging technical problems, and transforming ideas into practical software solutions." width="100%" />
+
+</div>
+
+<br />
+
+<!-- 04. CURRENT FOCUS -->
+<div align="center">
+
+<img src="./assets/header-focus.svg" alt="Current Focus" width="100%" />
+
+<br /><br />
+
+<img src="./assets/focus-genai.svg" alt="Generative AI: LLMs, RAG, AI Agents, AI APIs" width="204" />
+<img src="./assets/focus-aiml.svg" alt="AI &amp; Machine Learning: Machine Learning, Data &amp; Analytics" width="204" />
+<img src="./assets/focus-backend.svg" alt="Backend Engineering: Java, Python, FastAPI, REST APIs, PostgreSQL" width="204" />
+<img src="./assets/focus-swe.svg" alt="Software Engineering: DSA, Database Systems, Docker, Architecture" width="204" />
+
+</div>
+
+<br />
+
+<!-- 05. TECH STACK -->
+<div align="center">
+
+<img src="./assets/header-tech.svg" alt="Tech Stack" width="100%" />
+
+<br /><br />
+
+<sub><b>Programming</b></sub><br />
+<a href="https://www.python.org/" title="Python"><img src="./assets/tech/python.svg" alt="Python" width="48" height="48" /></a>&nbsp;
+<a href="https://www.java.com/" title="Java"><img src="./assets/tech/java.svg" alt="Java" width="48" height="48" /></a>&nbsp;
+<a href="https://isocpp.org/" title="C++"><img src="./assets/tech/cpp.svg" alt="C++" width="48" height="48" /></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="./assets/tech/javascript.svg" alt="JavaScript" width="48" height="48" /></a>&nbsp;
+<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="./assets/tech/typescript.svg" alt="TypeScript" width="48" height="48" /></a>&nbsp;
+<a href="https://en.wikipedia.org/wiki/SQL" title="SQL"><img src="./assets/tech/sql.svg" alt="SQL" width="48" height="48" /></a>
+
+<br /><br />
+
+<sub><b>Frontend</b></sub><br />
+<a href="https://react.dev/" title="React"><img src="./assets/tech/react.svg" alt="React" width="48" height="48" /></a>&nbsp;
+<a href="https://nextjs.org/" title="Next.js (Exploring)"><img src="./assets/tech/nextjs.svg" alt="Next.js" width="48" height="48" /></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="./assets/tech/html5.svg" alt="HTML5" width="48" height="48" /></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="./assets/tech/css3.svg" alt="CSS3" width="48" height="48" /></a>&nbsp;
+<a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="./assets/tech/tailwindcss.svg" alt="Tailwind CSS" width="48" height="48" /></a>
+
+<br /><br />
+
+<sub><b>Backend</b></sub><br />
+<a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="./assets/tech/fastapi.svg" alt="FastAPI" width="48" height="48" /></a>&nbsp;
+<a href="https://nodejs.org/" title="Node.js"><img src="./assets/tech/nodejs.svg" alt="Node.js" width="48" height="48" /></a>&nbsp;
+<a href="https://expressjs.com/" title="Express.js (Exploring)"><img src="./assets/tech/express.svg" alt="Express.js" width="48" height="48" /></a>
+
+<br /><br />
+
+<sub><b>Database</b></sub><br />
+<a href="https://www.postgresql.org/" title="PostgreSQL"><img src="./assets/tech/postgresql.svg" alt="PostgreSQL" width="48" height="48" /></a>&nbsp;
+<a href="https://www.mysql.com/" title="MySQL"><img src="./assets/tech/mysql.svg" alt="MySQL" width="48" height="48" /></a>&nbsp;
+<a href="https://www.mongodb.com/" title="MongoDB"><img src="./assets/tech/mongodb.svg" alt="MongoDB" width="48" height="48" /></a>
+
+<br /><br />
+
+<sub><b>AI &amp; Machine Learning</b></sub><br />
+<a href="https://numpy.org/" title="NumPy"><img src="./assets/tech/numpy.svg" alt="NumPy" width="48" height="48" /></a>&nbsp;
+<a href="https://pandas.pydata.org/" title="Pandas"><img src="./assets/tech/pandas.svg" alt="Pandas" width="48" height="48" /></a>&nbsp;
+<a href="https://scikit-learn.org/" title="Scikit-learn"><img src="./assets/tech/scikitlearn.svg" alt="Scikit-learn" width="48" height="48" /></a>&nbsp;
+<a href="https://xgboost.readthedocs.io/" title="XGBoost"><img src="./assets/tech/xgboost.svg" alt="XGBoost" width="48" height="48" /></a>
+
+<br /><br />
+
+<sub><b>DevOps &amp; Cloud</b></sub><br />
+<a href="https://www.docker.com/" title="Docker"><img src="./assets/tech/docker.svg" alt="Docker" width="48" height="48" /></a>&nbsp;
+<a href="https://kubernetes.io/" title="Kubernetes (Exploring)"><img src="./assets/tech/kubernetes.svg" alt="Kubernetes" width="48" height="48" /></a>&nbsp;
+<a href="https://github.com/features/actions" title="GitHub Actions"><img src="./assets/tech/githubactions.svg" alt="GitHub Actions" width="48" height="48" /></a>
+
+<br /><br />
+
+<sub><b>Tools</b></sub><br />
+<a href="https://git-scm.com/" title="Git"><img src="./assets/tech/git.svg" alt="Git" width="48" height="48" /></a>&nbsp;
+<a href="https://github.com/" title="GitHub"><img src="./assets/tech/github.svg" alt="GitHub" width="48" height="48" /></a>&nbsp;
+<a href="https://code.visualstudio.com/" title="VS Code"><img src="./assets/tech/vscode.svg" alt="VS Code" width="48" height="48" /></a>&nbsp;
+<a href="https://www.figma.com/" title="Figma (Exploring)"><img src="./assets/tech/figma.svg" alt="Figma" width="48" height="48" /></a>&nbsp;
+<a href="https://vitejs.dev/" title="Vite"><img src="./assets/tech/vite.svg" alt="Vite" width="48" height="48" /></a>
+
+<br /><br />
+
+<sub><i>Active core stack · Continuously exploring Next.js, Express.js, Kubernetes &amp; Figma.</i></sub>
+
+</div>
+
+<br />
+
+<!-- 06. LIVE GITHUB TELEMETRY -->
+<div align="center">
+
+<img src="./assets/header-telemetry.svg" alt="Live GitHub Telemetry" width="100%" />
+
+<br /><br />
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/github-stats.svg" alt="Live Profile Metrics" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/github-languages.svg" alt="Language Distribution Across Original Public Repositories" width="100%" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br />
+
+<!-- 07. GITHUB CONTRIBUTION SNAKE -->
+<div align="center">
+
+<img src="./assets/header-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+
+<br /><br />
+
+<img src="./assets/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake Visualization" width="100%" />
+
+<br />
+
+<sub><i>Automated every 12 hours via <code>.github/workflows/snake.yml</code> and <code>.github/workflows/update-stats.yml</code>.</i></sub>
+
+</div>
+
+<br />
+
+<!-- 08. FAVORITE QUOTE -->
+<div align="center">
+
+<img src="./assets/header-quote.svg" alt="Favorite Quote" width="100%" />
+
+<br /><br />
+
+<img src="./assets/favorite-quotes.svg" alt="Build with curiosity. Engineer with purpose. Let your work speak." width="100%" />
+
+</div>
+
+<br />
+
+<!-- 09. LET'S CONNECT -->
+<div align="center">
+
+<img src="./assets/header-connect.svg" alt="Let's Connect" width="100%" />
+
+<br /><br />
+
+<a href="https://github.com/dhanush-m-c" target="_blank" rel="noopener noreferrer" title="GitHub">
+  <img src="./assets/social/github.svg" alt="GitHub" width="48" height="48" />
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://linkedin.com/in/dhanush-m-c" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+  <img src="./assets/social/linkedin.svg" alt="LinkedIn" width="48" height="48" />
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:dhanushmc14@gmail.com" title="Email Dhanush M C">
+  <img src="./assets/social/email.svg" alt="Email Dhanush M C" width="48" height="48" />
+</a>
+
+<br /><br />
+
+<a href="https://github.com/dhanush-m-c">GitHub</a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/dhanush-m-c">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:dhanushmc14@gmail.com">dhanushmc14@gmail.com</a>
+
+<br /><br />
+
+<!-- 10. CLOSING SIGNATURE -->
+<img src="./assets/closing-signature.svg" alt="KEEP BUILDING. KEEP LEARNING. KEEP EVOLVING." width="100%" />
 
 </div>

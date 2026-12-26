@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <style>
+    .tile { animation: popIn 4s ease-in-out infinite; }
+    .dot { animation: pulse 3.2s ease-in-out 0.36s infinite; }
+    @keyframes popIn { 0%, 100% { opacity: 0.92; } 50% { opacity: 1; } }
+    @keyframes pulse { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+  </style>
+  <g class="tile">
+    <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="40" cy="8" r="1.6" fill="#0E9FE5" class="dot"/>
+    <text x="8.5" y="21" font-family="'Space Grotesk','Inter',system-ui,sans-serif" font-style="italic" font-weight="500" font-size="9.5" letter-spacing="0.4" fill="#94A3B8">dmlc</text>
+    <text x="8" y="34" font-family="'Space Grotesk','Inter',system-ui,sans-serif" font-style="italic" font-weight="800" font-size="15.5" letter-spacing="-0.4" fill="#0E9FE5">XGB</text>
+    <rect x="8.5" y="37.5" width="31" height="2" rx="1" fill="#22D3EE" fill-opacity="0.75"/>
+  </g>
+</svg>

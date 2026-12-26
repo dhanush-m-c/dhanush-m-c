@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <style>
+    .tile { animation: popIn 4s ease-in-out infinite; }
+    .dot { animation: pulse 3.2s ease-in-out 0.12s infinite; }
+    @keyframes popIn { 0%, 100% { opacity: 0.92; } 50% { opacity: 1; } }
+    @keyframes pulse { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+  </style>
+  <g class="tile">
+    <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="40" cy="8" r="1.6" fill="#F4F7FB" class="dot"/>
+    <svg x="9" y="9" width="30" height="30" viewBox="0 0 128 128">
+      <path fill="#F4F7FB" d="M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z"/><path fill="#ffca00" d="M46.236 45.092h13.99v13.705h-13.99Z"/><path fill="#F4F7FB" d="M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z"/><path fill="#e70488" d="M68.245 69.011h13.99v13.705h-13.99Z"/><path fill="#F4F7FB" d="M90.248 0h13.99v96.554h-13.99Z"/>
+    </svg>
+  </g>
+</svg>

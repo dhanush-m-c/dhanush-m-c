@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 38" fill="none">
+  <rect x="0.5" y="0.5" width="399" height="37" rx="8" fill="#0D1117" stroke="#1E293B"/>
+  <circle cx="18" cy="19" r="3.5" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="23" fill="#F4F7FB" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">$ scan portrait.ascii --monochrome</text>
+  <text x="386" y="23" text-anchor="end" fill="#22D3EE" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">LIVE</text>
+</svg>

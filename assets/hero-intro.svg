@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="880" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="topRim" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.85"/>
+      <stop offset="78%" stop-color="#A78BFA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="50%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="role1Clip">
+      <rect x="160" y="90" width="0" height="32">
+        <animate attributeName="width" values="0;560;560;0;0" keyTimes="0;0.08;0.30;0.33;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="role2Clip">
+      <rect x="160" y="90" width="0" height="32">
+        <animate attributeName="width" values="0;0;560;560;0;0" keyTimes="0;0.34;0.42;0.63;0.66;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="role3Clip">
+      <rect x="160" y="90" width="0" height="32">
+        <animate attributeName="width" values="0;0;560;560;0" keyTimes="0;0.67;0.75;0.96;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <style>
+    .head { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .cur { animation: blink 0.9s steps(2, start) infinite; }
+    @keyframes blink { to { opacity: 0; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="225" rx="12" fill="url(#heroBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="878" height="224" rx="12" fill="url(#ambient)"/>
+  <line x1="100" y1="1" x2="780" y2="1" stroke="url(#topRim)" stroke-width="1.8"/>
+
+  <g stroke="#94A3B8" stroke-opacity="0.04">
+    <path d="M0 56H880M0 113H880M0 170H880"/>
+    <path d="M146 0V226M293 0V226M440 0V226M587 0V226M734 0V226"/>
+  </g>
+
+  <rect x="330" y="18" width="220" height="23" rx="11.5" fill="#111827" stroke="#1E293B"/>
+  <circle cx="345" cy="29.5" r="3" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="448" y="33.5" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">Engineering Identity · Ready</text>
+
+  <text x="440" y="78" text-anchor="middle" class="head" font-weight="700" font-size="34" letter-spacing="0.4" fill="#F8FAFC">Hi, I'm Dhanush M C 👋</text>
+
+  <g clip-path="url(#role1Clip)">
+    <text x="440" y="112" text-anchor="middle" class="mono" font-weight="600" font-size="15.5" letter-spacing="1.6" fill="#22D3EE">AI / ML Engineer in Progress</text>
+  </g>
+  <g clip-path="url(#role2Clip)">
+    <text x="440" y="112" text-anchor="middle" class="mono" font-weight="600" font-size="15.5" letter-spacing="1.6" fill="#60A5FA">Backend Developer · Python &amp; Java</text>
+  </g>
+  <g clip-path="url(#role3Clip)">
+    <text x="440" y="112" text-anchor="middle" class="mono" font-weight="600" font-size="15.5" letter-spacing="1.6" fill="#A78BFA">Software &amp; Systems Architecture</text>
+  </g>
+
+  <text x="440" y="146" text-anchor="middle" class="body" font-size="15.5" fill="#CBD5E1">Building intelligent systems and reliable software.</text>
+
+  <rect x="160" y="168" width="560" height="36" rx="8" fill="#111827" stroke="#1E293B"/>
+  <text x="180" y="190" class="mono" font-size="12" fill="#22C55E">dhanush@lpu:~$</text>
+  <text x="296" y="190" class="mono" font-size="12" fill="#CBD5E1">B.Tech CSE (AI &amp; ML) · Class of 2028 · github.com/dhanush-m-c</text>
+  <rect x="702" y="179" width="7" height="14" rx="1" fill="#22D3EE" class="cur"/>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "username": "dhanush-m-c",
+  "lastSyncedUtc": "2026-12-26 10:58 UTC",
+  "totalRepos": 9,
+  "originalRepos": 6,
+  "forkedRepos": 3,
+  "followers": 1,
+  "following": 1,
+  "totalStars": 0,
+  "totalContributions": 25,
+  "activeDaysCount": 10,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 23.1,
+      "color": "#60A5FA"
+    },
+    {
+      "name": "SCSS",
+      "pct": 20.72,
+      "color": "#A78BFA"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 20.72,
+      "color": "#F59E0B"
+    },
+    {
+      "name": "Python",
+      "pct": 17.03,
+      "color": "#22D3EE"
+    },
+    {
+      "name": "HTML",
+      "pct": 15.85,
+      "color": "#F97316"
+    },
+    {
+      "name": "CSS",
+      "pct": 2.43,
+      "color": "#22C55E"
+    }
+  ]
+}

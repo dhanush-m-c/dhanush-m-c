@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 38" fill="none">
+  <style>
+    .m{font-family:'JetBrains Mono',ui-monospace,monospace;}
+    .c1{animation:f1 7.5s infinite;} .c2{animation:f2 7.5s infinite;} .c3{animation:f3 7.5s infinite;}
+    .cur{animation:b 0.9s steps(2,start) infinite;}
+    @keyframes f1{0%,30%{opacity:1;}33%,97%{opacity:0;}100%{opacity:1;}}
+    @keyframes f2{0%,32%{opacity:0;}35%,64%{opacity:1;}67%,100%{opacity:0;}}
+    @keyframes f3{0%,66%{opacity:0;}69%,96%{opacity:1;}99%,100%{opacity:0;}}
+    @keyframes b{to{opacity:0;}}
+  </style>
+  <rect x="0.5" y="0.5" width="639" height="37" rx="8" fill="#111827" stroke="#1E293B"/>
+  <text x="16" y="23" class="m" font-size="11" fill="#22D3EE">&gt;_</text>
+  <g class="c1">
+    <text x="38" y="23" class="m" font-size="11" fill="#CBD5E1">async def infer_state(x: Vector) -&gt; Prediction: return model.score(x)</text>
+  </g>
+  <g class="c2" opacity="0">
+    <text x="38" y="23" class="m" font-size="11" fill="#60A5FA">@router.get("/v1/metrics") async def health(db: Pool): return await db.ping()</text>
+  </g>
+  <g class="c3" opacity="0">
+    <text x="38" y="23" class="m" font-size="11" fill="#22C55E">public List&lt;Node&gt; traverse(Node root) { return graph.bfsShortestPath(root); }</text>
+  </g>
+  <rect x="616" y="13" width="6.5" height="12.5" rx="1" fill="#22D3EE" class="cur"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 90" fill="none">
+  <style>
+    .body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="89" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="380" y="0.5" width="120" height="2" rx="1" fill="#22D3EE"/>
+  <text x="440" y="38" text-anchor="middle" class="body" font-style="italic" font-size="15.5" font-weight="400" fill="#CBD5E1">"I enjoy engineering intelligent systems, solving challenging technical problems,</text>
+  <text x="440" y="64" text-anchor="middle" class="body" font-style="italic" font-size="15.5" font-weight="400" fill="#CBD5E1">and transforming ideas into practical software solutions."</text>
+</svg>
