@@ -6,8 +6,8 @@ Your previous live GitHub profile README is preserved at `README.backup.md`.
 
 ## 2. Final Polished Sections & Assets
 
-1. **Hero**: `assets/hero-intro.svg`, `assets/hero-workstation-top.svg`, clarity-enhanced `assets/dhanush-natural.gif` (`1.77 MB` rendered at balanced `600px` inside native `660×501`) with `assets/dhanush-workstation.png` static fallback via `<picture>`, `assets/hero-workstation-bottom.svg`.
-2. **ASCII Portrait + Neofetch Terminal**: `assets/portrait-top.svg`, square `1:1` (`460×460`) progressive top-to-bottom reveal animation `assets/ascii-portrait.gif` (smooth dark-to-crisp downward reveal, subtle character illumination & gentle loop directly from `1254×1254` source) with `assets/ascii-portrait.png` static fallback inside `<picture>`, `assets/portrait-scanline.svg`, `assets/neofetch-terminal.svg`.
+1. **Hero**: `assets/hero-intro.svg`, `assets/hero-workstation-top.svg`, de-dithered `2.5×` HiDPI `assets/dhanush-natural.gif` (`1650×1252`, `4.29 MB`, `195` frames rendered at balanced `600px`) with `4K`-width `assets/dhanush-workstation.png` (`3840×2915`, `3.83 MB`) static fallback via `<picture>`, `assets/hero-workstation-bottom.svg`.
+2. **ASCII Portrait + Neofetch Terminal**: `assets/portrait-top.svg`, full native `1254×1254` square `1:1` progressive top-to-bottom reveal animation `assets/ascii-portrait.gif` (`2.83 MB`, zero-dither monochrome + cyan brackets from `1254×1254` source) with `assets/ascii-portrait.png` (`1254×1254`) static fallback inside `<picture>`, `assets/portrait-scanline.svg`, `assets/neofetch-terminal.svg`.
 3. **About Me**: Centered `Inter` copy + `assets/about-statement.svg`.
 4. **Current Focus**: Four aligned `width="204"` cards (`assets/focus-*.svg`).
 5. **Tech Stack**: `29` uniform `48×48` official tiles (`assets/tech/*.svg`).
