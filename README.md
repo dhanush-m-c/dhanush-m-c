@@ -91,7 +91,7 @@
 
 <br /><br />
 
-<sub><b>Programming</b></sub><br />
+<b>Programming</b><br />
 <a href="https://www.python.org/" title="Python"><img src="./assets/tech/python.svg" alt="Python" width="48" height="48" /></a>&nbsp;
 <a href="https://www.java.com/" title="Java"><img src="./assets/tech/java.svg" alt="Java" width="48" height="48" /></a>&nbsp;
 <a href="https://isocpp.org/" title="C++"><img src="./assets/tech/cpp.svg" alt="C++" width="48" height="48" /></a>&nbsp;
@@ -101,7 +101,7 @@
 
 <br /><br />
 
-<sub><b>Frontend</b></sub><br />
+<b>Frontend</b><br />
 <a href="https://react.dev/" title="React"><img src="./assets/tech/react.svg" alt="React" width="48" height="48" /></a>&nbsp;
 <a href="https://nextjs.org/" title="Next.js (Exploring)"><img src="./assets/tech/nextjs.svg" alt="Next.js" width="48" height="48" /></a>&nbsp;
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="./assets/tech/html5.svg" alt="HTML5" width="48" height="48" /></a>&nbsp;
@@ -110,21 +110,21 @@
 
 <br /><br />
 
-<sub><b>Backend</b></sub><br />
+<b>Backend</b><br />
 <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="./assets/tech/fastapi.svg" alt="FastAPI" width="48" height="48" /></a>&nbsp;
 <a href="https://nodejs.org/" title="Node.js"><img src="./assets/tech/nodejs.svg" alt="Node.js" width="48" height="48" /></a>&nbsp;
 <a href="https://expressjs.com/" title="Express.js (Exploring)"><img src="./assets/tech/express.svg" alt="Express.js" width="48" height="48" /></a>
 
 <br /><br />
 
-<sub><b>Database</b></sub><br />
+<b>Database</b><br />
 <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="./assets/tech/postgresql.svg" alt="PostgreSQL" width="48" height="48" /></a>&nbsp;
 <a href="https://www.mysql.com/" title="MySQL"><img src="./assets/tech/mysql.svg" alt="MySQL" width="48" height="48" /></a>&nbsp;
 <a href="https://www.mongodb.com/" title="MongoDB"><img src="./assets/tech/mongodb.svg" alt="MongoDB" width="48" height="48" /></a>
 
 <br /><br />
 
-<sub><b>AI &amp; Machine Learning</b></sub><br />
+<b>AI &amp; Machine Learning</b><br />
 <a href="https://numpy.org/" title="NumPy"><img src="./assets/tech/numpy.svg" alt="NumPy" width="48" height="48" /></a>&nbsp;
 <a href="https://pandas.pydata.org/" title="Pandas"><img src="./assets/tech/pandas.svg" alt="Pandas" width="48" height="48" /></a>&nbsp;
 <a href="https://scikit-learn.org/" title="Scikit-learn"><img src="./assets/tech/scikitlearn.svg" alt="Scikit-learn" width="48" height="48" /></a>&nbsp;
@@ -132,14 +132,14 @@
 
 <br /><br />
 
-<sub><b>DevOps &amp; Cloud</b></sub><br />
+<b>DevOps &amp; Cloud</b><br />
 <a href="https://www.docker.com/" title="Docker"><img src="./assets/tech/docker.svg" alt="Docker" width="48" height="48" /></a>&nbsp;
 <a href="https://kubernetes.io/" title="Kubernetes (Exploring)"><img src="./assets/tech/kubernetes.svg" alt="Kubernetes" width="48" height="48" /></a>&nbsp;
 <a href="https://github.com/features/actions" title="GitHub Actions"><img src="./assets/tech/githubactions.svg" alt="GitHub Actions" width="48" height="48" /></a>
 
 <br /><br />
 
-<sub><b>Tools</b></sub><br />
+<b>Tools</b><br />
 <a href="https://git-scm.com/" title="Git"><img src="./assets/tech/git.svg" alt="Git" width="48" height="48" /></a>&nbsp;
 <a href="https://github.com/" title="GitHub"><img src="./assets/tech/github.svg" alt="GitHub" width="48" height="48" /></a>&nbsp;
 <a href="https://code.visualstudio.com/" title="VS Code"><img src="./assets/tech/vscode.svg" alt="VS Code" width="48" height="48" /></a>&nbsp;

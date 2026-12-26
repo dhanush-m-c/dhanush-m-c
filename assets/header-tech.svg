@@ -14,5 +14,5 @@
   </style>
   <rect x="0.5" y="0.5" width="879" height="53" rx="10" fill="#0D1117" stroke="#1E293B" stroke-width="1.2"/>
   <line x1="120" y1="53" x2="760" y2="53" stroke="url(#hdrAccent)" stroke-width="1.5"/>
-  <text x="440" y="34" text-anchor="middle" class="head" font-size="20" font-weight="600" letter-spacing="0.6" fill="#F8FAFC">Tech Stack</text>
+  <text x="440" y="38" text-anchor="middle" class="head" font-size="32" font-weight="600" letter-spacing="0.6" fill="#F8FAFC">Tech Stack</text>
 </svg>
