@@ -35,7 +35,7 @@
 
   <!-- LEFT: Total Contributions -->
   <g class="num">
-    <text x="146.5" y="88" text-anchor="middle" class="head" font-size="34" font-weight="700" fill="#F8FAFC">43</text>
+    <text x="146.5" y="88" text-anchor="middle" class="head" font-size="34" font-weight="700" fill="#F8FAFC">49</text>
     <text x="146.5" y="122" text-anchor="middle" class="head" font-size="14" font-weight="600" fill="#A78BFA">Total Contributions</text>
     <text x="146.5" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Jan 1, 2026 – Present</text>
   </g>
@@ -47,17 +47,17 @@
     <!-- Subtle top flame badge cleanly centered at top of ring -->
     <circle cx="440" cy="42" r="9.5" fill="#080B12" stroke="#1E293B"/>
     <path d="M440 35.5C440 35.5 443.8 39 443.8 42.3C443.8 44.5 442.1 46.2 440 46.2C437.9 46.2 436.2 44.5 436.2 42.3C436.2 40.9 436.9 39.6 437.7 38.7C437.7 39.8 438.4 40.5 439.2 40.5C439.8 40.5 440 38.2 440 35.5Z" fill="#22D3EE"/>
-    <text x="440" y="88" text-anchor="middle" class="head" font-size="28" font-weight="700" fill="#F8FAFC">2</text>
+    <text x="440" y="88" text-anchor="middle" class="head" font-size="28" font-weight="700" fill="#F8FAFC">3</text>
     <text x="440" y="136" text-anchor="middle" class="head" font-size="14" font-weight="600" fill="#22D3EE">Current Streak</text>
-    <text x="440" y="156" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Dec 31, 2026 – Jan 1, 2027</text>
+    <text x="440" y="156" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Dec 31, 2026 – Jan 2, 2027</text>
   </g>
 
   <!-- RIGHT: Longest Streak -->
   <g class="num3">
-    <text x="733.5" y="88" text-anchor="middle" class="head" font-size="34" font-weight="700" fill="#F8FAFC">2</text>
+    <text x="733.5" y="88" text-anchor="middle" class="head" font-size="34" font-weight="700" fill="#F8FAFC">3</text>
     <text x="733.5" y="122" text-anchor="middle" class="head" font-size="14" font-weight="600" fill="#A78BFA">Longest Streak</text>
-    <text x="733.5" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Dec 31, 2026 – Jan 1, 2027</text>
+    <text x="733.5" y="148" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Dec 31, 2026 – Jan 2, 2027</text>
   </g>
 
-  <text x="440" y="185" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B">Synced 2027-01-01 19:31 UTC · GitHub GraphQL API</text>
+  <text x="440" y="185" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B">Synced 2027-01-02 05:07 UTC · GitHub GraphQL API</text>
 </svg>
