@@ -11,25 +11,25 @@
   <text x="18" y="24" class="head" font-size="13" font-weight="600" fill="#60A5FA">Language Distribution</text>
   <text x="454" y="24" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">Original Repos (Bytes)</text>
   <text x="20" y="64" class="sans" font-size="12" font-weight="500" fill="#F8FAFC">Python</text>
-  <text x="452" y="64" text-anchor="end" class="mono" font-size="11" fill="#60A5FA">39.0%</text>
+  <text x="452" y="64" text-anchor="end" class="mono" font-size="11" fill="#60A5FA">40.5%</text>
   <rect x="20" y="70" width="432" height="7" rx="3.5" fill="#111827" stroke="#1E293B"/>
-  <rect x="20" y="70" width="168" height="7" rx="3.5" fill="#60A5FA" class="bar" style="animation-delay:0.00s"/>
+  <rect x="20" y="70" width="175" height="7" rx="3.5" fill="#60A5FA" class="bar" style="animation-delay:0.00s"/>
   <text x="20" y="91" class="sans" font-size="12" font-weight="500" fill="#F8FAFC">TypeScript</text>
-  <text x="452" y="91" text-anchor="end" class="mono" font-size="11" fill="#A78BFA">36.1%</text>
+  <text x="452" y="91" text-anchor="end" class="mono" font-size="11" fill="#A78BFA">35.5%</text>
   <rect x="20" y="97" width="432" height="7" rx="3.5" fill="#111827" stroke="#1E293B"/>
-  <rect x="20" y="97" width="156" height="7" rx="3.5" fill="#A78BFA" class="bar" style="animation-delay:0.10s"/>
+  <rect x="20" y="97" width="153" height="7" rx="3.5" fill="#A78BFA" class="bar" style="animation-delay:0.10s"/>
   <text x="20" y="118" class="sans" font-size="12" font-weight="500" fill="#F8FAFC">JavaScript</text>
-  <text x="452" y="118" text-anchor="end" class="mono" font-size="11" fill="#F59E0B">8.1%</text>
+  <text x="452" y="118" text-anchor="end" class="mono" font-size="11" fill="#F59E0B">7.8%</text>
   <rect x="20" y="124" width="432" height="7" rx="3.5" fill="#111827" stroke="#1E293B"/>
-  <rect x="20" y="124" width="35" height="7" rx="3.5" fill="#F59E0B" class="bar" style="animation-delay:0.20s"/>
+  <rect x="20" y="124" width="34" height="7" rx="3.5" fill="#F59E0B" class="bar" style="animation-delay:0.20s"/>
   <text x="20" y="145" class="sans" font-size="12" font-weight="500" fill="#F8FAFC">SCSS</text>
-  <text x="452" y="145" text-anchor="end" class="mono" font-size="11" fill="#22D3EE">8.1%</text>
+  <text x="452" y="145" text-anchor="end" class="mono" font-size="11" fill="#22D3EE">7.8%</text>
   <rect x="20" y="151" width="432" height="7" rx="3.5" fill="#111827" stroke="#1E293B"/>
-  <rect x="20" y="151" width="35" height="7" rx="3.5" fill="#22D3EE" class="bar" style="animation-delay:0.30s"/>
+  <rect x="20" y="151" width="34" height="7" rx="3.5" fill="#22D3EE" class="bar" style="animation-delay:0.30s"/>
   <text x="20" y="172" class="sans" font-size="12" font-weight="500" fill="#F8FAFC">HTML</text>
-  <text x="452" y="172" text-anchor="end" class="mono" font-size="11" fill="#F97316">6.2%</text>
+  <text x="452" y="172" text-anchor="end" class="mono" font-size="11" fill="#F97316">6.0%</text>
   <rect x="20" y="178" width="432" height="7" rx="3.5" fill="#111827" stroke="#1E293B"/>
-  <rect x="20" y="178" width="27" height="7" rx="3.5" fill="#F97316" class="bar" style="animation-delay:0.40s"/>
+  <rect x="20" y="178" width="26" height="7" rx="3.5" fill="#F97316" class="bar" style="animation-delay:0.40s"/>
   <text x="20" y="199" class="sans" font-size="12" font-weight="500" fill="#F8FAFC">PLpgSQL</text>
   <text x="452" y="199" text-anchor="end" class="mono" font-size="11" fill="#22C55E">1.2%</text>
   <rect x="20" y="205" width="432" height="7" rx="3.5" fill="#111827" stroke="#1E293B"/>
